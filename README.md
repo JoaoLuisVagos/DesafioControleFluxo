@@ -21,7 +21,7 @@ Projeto desenvolvido durante o curso da **[DIO](https://www.dio.me/)**, com foco
 ![DIO](https://img.shields.io/badge/DIO-0A0A0A?style=for-the-badge&logo=dio&logoColor=white)
 
 - **Linguagem:** Java
-- **Ferramentas:** JDK, IDE (VS Code, IntelliJ ou Eclipse)
+- **Ferramentas:** JDK, IDE
 
 ---
 
@@ -29,26 +29,27 @@ Projeto desenvolvido durante o curso da **[DIO](https://www.dio.me/)**, com foco
 
 1. Clone o repositório:
    ```bash
-        git clone <URL_DO_REPOSITORIO>
+     git clone https://github.com/JoaoLuisVagos/DesafioControleFluxo.git
    ```
 2. Entre na pasta do projeto:
 
     ```bash
-        cd contador-controle-fluxo
+     cd contador-controle-fluxo
     ```
 
 3. Compile o código:
 
     ```bash
-        javac Contador.java
+     javac Contador.java
     ```
 4. Execute a aplicação:
 
     ```bash
-        java Contador
+     java Contador
     ```
 📌 Exemplo de Uso
 
+```text
 Digite o primeiro parâmetro:
 5
 Digite o segundo parâmetro:
@@ -66,8 +67,10 @@ Digite o primeiro parâmetro:
 Digite o segundo parâmetro:
 5
 O segundo parâmetro deve ser maior que o primeiro
+```
 
 🧠 Aprendizados
+```text
 Entrada de dados via Scanner.
 
 Criação de exceções personalizadas.
@@ -75,6 +78,9 @@ Criação de exceções personalizadas.
 Estruturas de controle de fluxo: if e for.
 
 Boas práticas em tratamento de erros.
+```
 
 👨‍💻 Autor
 João Luis de Almeida Vagos
+
+Linkedin: www.linkedin.com/in/joao-luis-de-almeida-vagos-531a61244
